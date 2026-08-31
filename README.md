@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-ROGM870421MTSDNT02
+ROGM870421MTSDNT02
